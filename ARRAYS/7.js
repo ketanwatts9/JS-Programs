@@ -1,0 +1,10 @@
+let sub = ["Hindi", "English", "Maths", "Science"];
+console.log(sub);
+sub.push("SST");
+console.log(sub);
+sub.pop();
+console.log(sub);
+sub.shift();
+console.log(sub);
+sub.unshift("Punjabi");
+console.log(sub);

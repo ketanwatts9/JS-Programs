@@ -1,0 +1,1 @@
+console.log("My name is ketan \nI am learning JavaScript.");

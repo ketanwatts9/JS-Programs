@@ -1,0 +1,12 @@
+let num = 10;
+let str = "hello";
+let bool = true;
+console.log(num);
+console.log(str);
+console.log(bool);
+console.log(typeof num);
+console.log(typeof str);
+console.log(typeof bool);
+num = "changed";
+console.log(num);
+console.log(typeof num);
