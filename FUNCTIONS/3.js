@@ -1,0 +1,9 @@
+function fact(n){
+    let fact = 1;
+    for(let i = 1;i<=n;i++){
+        fact *= i;
+    }
+    console.log(fact);
+}
+fact(5);
+fact(4);

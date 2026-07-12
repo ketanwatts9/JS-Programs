@@ -1,0 +1,1 @@
+document.getElementById("box").innerHTML = "<h2>Hello World</h2>";

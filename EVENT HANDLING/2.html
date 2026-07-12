@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form id="myForm">
+    <input type="text" id="username">
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function(event) {
+
+    let name = document.getElementById("username").value;
+
+    if(name === ""){
+        alert("Username cannot be empty");
+        event.preventDefault();
+    }
+
+});
+</script>
+
+</body>
+</html>
